@@ -1,3 +1,10 @@
+> [!NOTE]
+> **This is a fork of [usernotnull/tall-toasts](https://github.com/usernotnull/tall-toasts)**, created and maintained by John F ([@usernotnull](https://github.com/usernotnull)). All credit for this package goes to the original author.
+>
+> The only change in this fork is a widened `illuminate/contracts` constraint to allow Laravel 13 (branch `laravel-13`, tags `v2.2.1`+), as a stopgap until upstream releases Laravel 13 support (see upstream [#678](https://github.com/usernotnull/tall-toasts/issues/678) and [#684](https://github.com/usernotnull/tall-toasts/pull/684)). No features or behavior were changed.
+>
+> This fork is distributed under the original [MIT License](LICENSE), with the original copyright notice retained. Please report issues and contribute to the [upstream repository](https://github.com/usernotnull/tall-toasts). Once upstream supports Laravel 13, use the official package instead.
+
 <div align="center">
 
 # Beautiful Notification Toasts For Laravel & Livewire
